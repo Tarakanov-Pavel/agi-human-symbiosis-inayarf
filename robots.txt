@@ -1,0 +1,13 @@
+User-agent: *
+Disallow: /*.php$
+
+Disallow: /*.jpg$
+Disallow: /*.jpeg$
+Disallow: /*.webp$
+Disallow: /*.bmp$
+
+Allow: /$  # Allow main page indexing
+Allow: /*.htm$
+Allow: /*.html$
+Allow: /*.htm?
+Allow: /*.html?

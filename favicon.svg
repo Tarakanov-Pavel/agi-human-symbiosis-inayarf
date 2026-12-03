@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 612 792">
+  <!-- Generator: Adobe Illustrator 29.5.0, SVG Export Plug-In . SVG Version: 2.1.0 Build 137)  -->
+  <defs>
+    <style>
+      .st0 {
+        opacity: .75;
+      }
+
+      .st1 {
+        fill: #fff;
+      }
+
+      .st1, .st2 {
+        stroke: #8c6f4d;
+        stroke-miterlimit: 10;
+        stroke-width: 39px;
+      }
+
+      .st2 {
+        fill: #8c6f4d;
+      }
+    </style>
+  </defs>
+  <g id="Layer_11" class="st0">
+    <ellipse class="st1" cx="305.74" cy="374.03" rx="266.75" ry="339.36"/>
+    <ellipse class="st2" cx="305.74" cy="363.33" rx="29.37" ry="44.29"/>
+    <polygon class="st2" points="546.42 304.25 41.62 411.24 44.59 428.66 549.38 321.67 546.42 304.25"/>
+    <polygon class="st2" points="558.78 415.77 43.58 317.76 45.95 304.25 561.15 402.26 558.78 415.77"/>
+    <polygon class="st2" points="340.22 69.38 269.46 679.84 278.82 682.54 349.59 72.08 340.22 69.38"/>
+    <polygon class="st2" points="253.77 60.13 345.14 698.23 359 696.63 267.63 58.54 253.77 60.13"/>
+  </g>
+</svg>
