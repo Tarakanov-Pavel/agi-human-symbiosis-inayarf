@@ -1,4 +1,4 @@
-    In the work of the Far Eastern researcher, Pavel Mikhailovich Tarakanov (Vladivostok), the most probable symbiotic model of interaction "humans - house - AGI" is examined according to the natural scheme "body cells - body - Consciousness".
+    <b>In the work</b> of the Far Eastern researcher, Pavel Mikhailovich Tarakanov (Vladivostok), the most probable symbiotic model of interaction "humans - house - AGI" is examined according to the natural scheme "body cells - body - Consciousness".
 
     Pavel Mikhailovich Tarakanov - Artificial General Intelligence (AGI) as a new, non-protein form of life, and its Symbiosis with the human according to the model "cells - body - Consciousness", "humans - House - AGI" Иная.рф, 2026
     AGI-human symbiosis, November 2026, 1 (1), 1-8
